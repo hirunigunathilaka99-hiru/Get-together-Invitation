@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>95 / 96 A/L බැච් සුහද හමුව | සොරබොර ගෙදර</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Sinhala + Luxury Editorial Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Sinhala:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#091220',
+              900: '#0F1D32',
+              800: '#162944',
+              700: '#213A5E',
+            },
+            cream: {
+              50: '#FAF7F2',
+              100: '#F5EFE6',
+              200: '#EAE0D0',
+              300: '#D8C7AE',
+            },
+            gold: {
+              200: '#EBD7AE',
+              300: '#D9BC84',
+              400: '#C8A96E',
+              500: '#B08F52',
+            },
+          },
+          fontFamily: {
+            sans: ['"Noto Sans Sinhala"', 'sans-serif'],
+            serif: ['"Noto Serif Sinhala"', '"Cormorant Garamond"', '"Playfair Display"', 'serif'],
+            display: ['"Cormorant Garamond"', '"Playfair Display"', '"Noto Serif Sinhala"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Champagne Gold Metallic Text */
+    .gold-text {
+      background: linear-gradient(135deg, #EBD7AE 0%, #C8A96E 48%, #B08F52 78%, #EBD7AE 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Luxury Muted Navy Hero Background (Zero Green) */
+    .hero-bg {
+      background:
+        radial-gradient(circle at 18% 22%, rgba(200, 169, 110, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 82% 72%, rgba(33, 58, 94, 0.72) 0%, transparent 52%),
+        linear-gradient(160deg, #091220 0%, #0F1D32 52%, #162944 100%);
+    }
+
+    /* Subtle Warm Light Particles */
+    .particle {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(235, 215, 174, 0.72) 0%, rgba(200, 169, 110, 0.22) 50%, transparent 75%);
+      pointer-events: none;
+      animation: driftUp linear infinite;
+    }
+
+    @keyframes driftUp {
+      0% { transform: translateY(0) scale(0.8); opacity: 0; }
+      18% { opacity: 0.65; }
+      82% { opacity: 0.45; }
+      100% { transform: translateY(-108vh) scale(1.15); opacity: 0; }
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes softBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+    .soft-bounce {
+      animation: softBounce 2.2s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-cream-100 text-navy-900 font-sans antialiased overflow-x-hidden selection:bg-gold-300 selection:text-navy-950">
+
+  <!-- ==================== 1. HERO SECTION ==================== -->
+  <header class="hero-bg relative min-h-screen w-full flex flex-col items-center justify-center text-center px-5 py-16 overflow-hidden">
+    <div id="particle-container" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
+
+    <div class="relative z-10 flex items-center justify-center gap-3 mb-6">
+      <span class="w-10 sm:w-16 h-px bg-gold-400/50"></span>
+      <span class="text-gold-200 text-xs sm:text-sm tracking-[0.24em] uppercase font-medium">
+        සුහද ආරාධනාව
+      </span>
+      <span class="w-10 sm:w-16 h-px bg-gold-400/50"></span>
+    </div>
+
+    <div class="relative z-10 max-w-2xl mx-auto">
+      <p class="font-display text-4xl sm:text-6xl font-bold gold-text tracking-wide">
+        95 / 96 A/L
+      </p>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold text-cream-50 mt-2 leading-snug">
+        බැච් සුහද හමුව
+      </h1>
+      <p class="font-serif italic text-lg sm:text-2xl text-gold-200 mt-2">
+        පැරණි මතක අලුත් කරමු
+      </p>
+
+      <div class="flex items-center justify-center gap-2 my-6">
+        <span class="w-12 h-px bg-gold-400/35"></span>
+        <i data-lucide="sparkles" class="w-4 h-4 text-gold-400"></i>
+        <span class="w-12 h-px bg-gold-400/35"></span>
+      </div>
+
+      <p class="text-cream-100/90 text-base sm:text-lg leading-relaxed max-w-xl mx-auto font-light">
+        පාසල් කාලයේ සුන්දර මතකයන් ආයෙත් අලුත් කරගන්න, හිනාවෙලා කතා කරලා සතුටු වෙන්න —
+        <span class="text-gold-200 font-semibold">ඔයාලා හැමෝටම සාදරයෙන් ආරාධනා කරනවා!</span>
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 text-xs sm:text-sm text-gold-200">
+        <span class="inline-flex items-center gap-1.5 bg-navy-950/60 border border-gold-400/30 px-4 py-2 rounded-full">
+          <i data-lucide="calendar" class="w-4 h-4 text-gold-400"></i>
+          2026 දෙසැම්බර් 26 (සෙනසුරාදා)
+        </span>
+        <span class="inline-flex items-center gap-1.5 bg-navy-950/60 border border-gold-400/30 px-4 py-2 rounded-full">
+          <i data-lucide="map-pin" class="w-4 h-4 text-gold-400"></i>
+          සොරබොර ගෙදර හොටෙල් පරිශ්‍රය
+        </span>
+      </div>
+    </div>
+
+    <a href="#countdown" class="relative z-10 mt-14 inline-flex flex-col items-center gap-1.5 text-gold-200/90 hover:text-gold-200 transition">
+      <span class="text-xs tracking-wider">පහළට යන්න</span>
+      <i data-lucide="chevron-down" class="w-5 h-5 soft-bounce"></i>
+    </a>
+  </header>
+
+  <!-- ==================== 2. LIVE COUNTDOWN TIMER ==================== -->
+  <section id="countdown" class="relative -mt-8 z-20 px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto bg-cream-50 rounded-3xl shadow-xl border border-gold-400/35 p-6 sm:p-8 reveal">
+      <div class="text-center mb-5">
+        <p class="text-xs font-semibold tracking-widest text-gold-500 uppercase">Save The Date</p>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mt-1">
+          සුහද හමුවට තව...
+        </h2>
+      </div>
+
+      <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-4 text-center">
+        <div class="bg-navy-900 rounded-2xl py-3.5 px-2 sm:py-5 border border-gold-400/25">
+          <span id="days" class="block font-display text-2xl sm:text-4xl font-bold gold-text">00</span>
+          <span class="text-[11px] sm:text-xs text-cream-200 mt-1 block">දින</span>
+        </div>
+        <div class="bg-navy-900 rounded-2xl py-3.5 px-2 sm:py-5 border border-gold-400/25">
+          <span id="hours" class="block font-display text-2xl sm:text-4xl font-bold gold-text">00</span>
+          <span class="text-[11px] sm:text-xs text-cream-200 mt-1 block">පැය</span>
+        </div>
+        <div class="bg-navy-900 rounded-2xl py-3.5 px-2 sm:py-5 border border-gold-400/25">
+          <span id="minutes" class="block font-display text-2xl sm:text-4xl font-bold gold-text">00</span>
+          <span class="text-[11px] sm:text-xs text-cream-200 mt-1 block">මිනිත්තු</span>
+        </div>
+        <div class="bg-navy-900 rounded-2xl py-3.5 px-2 sm:py-5 border border-gold-400/25">
+          <span id="seconds" class="block font-display text-2xl sm:text-4xl font-bold gold-text">00</span>
+          <span class="text-[11px] sm:text-xs text-cream-200 mt-1 block">තත්පර</span>
+        </div>
+      </div>
+
+      <p id="countdown-ended" class="hidden text-center font-serif text-lg sm:text-xl font-bold text-navy-900 mt-4">
+        සුහද හමුව ආරම්භ වී ඇත! ඔබ සැම සාදරයෙන් පිළිගනිමු!
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 3. EVENT DETAILS ==================== -->
+  <section id="details" class="py-16 sm:py-20 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10 reveal">
+        <p class="text-xs font-semibold tracking-widest text-gold-500 uppercase">Event Details</p>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+          උත්සවයේ විස්තර
+        </h2>
+        <div class="w-16 h-px bg-gold-400 mx-auto mt-3"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <article class="reveal bg-cream-50 rounded-3xl p-6 border border-cream-300 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-navy-900 text-gold-300 flex items-center justify-center mb-4">
+            <i data-lucide="calendar-heart" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-sm font-semibold text-gold-500 mb-1">දිනය</h3>
+          <p class="font-serif text-xl font-bold text-navy-900">2026 දෙසැම්බර් 26</p>
+          <p class="text-xs text-navy-700/80 mt-1">සෙනසුරාදා</p>
+        </article>
+
+        <article class="reveal bg-cream-50 rounded-3xl p-6 border border-cream-300 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-navy-900 text-gold-300 flex items-center justify-center mb-4">
+            <i data-lucide="clock" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-sm font-semibold text-gold-500 mb-1">වේලාව</h3>
+          <p class="font-serif text-xl font-bold text-navy-900">උදේ 8.30 සිට හවස 4.00 දක්වා</p>
+          <p class="text-xs text-navy-700/80 mt-1">දවස පුරා සුහද හමුව</p>
+        </article>
+
+        <article class="reveal bg-cream-50 rounded-3xl p-6 border border-cream-300 shadow-sm text-center sm:col-span-2 lg:col-span-1">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-navy-900 text-gold-300 flex items-center justify-center mb-4">
+            <i data-lucide="map-pin" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-sm font-semibold text-gold-500 mb-1">ස්ථානය</h3>
+          <p class="font-serif text-lg font-bold text-navy-900 leading-snug">
+            සොරබොර ගෙදර හොටෙල් පරිශ්‍රය
+          </p>
+          <p class="text-xs text-navy-700/80 mt-1">
+            Sorabora Gedara Hotel, Mahiyanganaya<br />
+            Sorabora Wewa Road, Mahiyanganaya 90700
+          </p>
+          <a
+            href="tel:0552258307"
+            class="inline-flex items-center gap-1.5 mt-3 text-xs font-semibold text-navy-900 bg-cream-200 hover:bg-gold-200 px-3.5 py-1.5 rounded-full transition"
+          >
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-500"></i>
+            හෝටලය: 0552 258 307
+          </a>
+        </article>
+      </div>
+
+      <!-- Google Maps & Hotel Call Action Banner -->
+      <div class="mt-8 reveal bg-navy-900 rounded-3xl p-6 sm:p-8 text-cream-50 flex flex-col md:flex-row items-center justify-between gap-5 shadow-xl border border-gold-400/25">
+        <div class="flex items-center gap-4 text-center md:text-left">
+          <div class="hidden sm:flex w-12 h-12 rounded-2xl bg-gold-400/15 text-gold-300 items-center justify-center shrink-0">
+            <i data-lucide="navigation" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-gold-200">
+              සොරබොර ගෙදර හොටෙල් පරිශ්‍රය
+            </h3>
+            <p class="text-xs sm:text-sm text-cream-200/80 mt-0.5">
+              Sorabora Wewa Road, Mahiyanganaya 90700 • 0552 258 307
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+          <a
+            href="tel:0552258307"
+            class="inline-flex items-center justify-center gap-2 bg-navy-800 hover:bg-navy-700 text-gold-200 border border-gold-400/35 font-semibold text-sm px-5 py-3 rounded-full transition"
+          >
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            හෝටලයට අමතන්න
+          </a>
+          <a
+            href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJUefjG1q95DoRYwOlQFI9Lyw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-navy-950 font-semibold text-sm px-6 py-3 rounded-full shadow-md transition"
+          >
+            <i data-lucide="map" class="w-4 h-4"></i>
+            Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. GALLERY (NO UPLOAD PROMPT) ==================== -->
+  <section id="gallery" class="py-16 sm:py-20 px-4 sm:px-6 bg-cream-50 border-y border-cream-300">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-10 reveal">
+        <p class="text-xs font-semibold tracking-widest text-gold-500 uppercase">Our Memories</p>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+          අපේ පැරණි මතක
+        </h2>
+        <div class="w-16 h-px bg-gold-400 mx-auto mt-3"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <figure class="reveal bg-cream-100 p-3 rounded-3xl border border-cream-300 shadow-sm">
+          <div class="relative w-full h-56 rounded-2xl overflow-hidden bg-navy-900">
+            <img
+              src="WhatsApp Image 2026-12-20 at 13.41.58 (1).jpeg"
+              alt="95/96 A/L බැච් මතක 1"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-4 text-center text-cream-200">
+              <i data-lucide="image" class="w-7 h-7 text-gold-400 mb-2"></i>
+              <span class="text-xs font-medium">WhatsApp Image 2026-12-20 at 13.41.58 (1).jpeg</span>
+            </div>
+          </div>
+          <figcaption class="mt-3 text-center">
+            <p class="font-serif text-sm font-semibold text-navy-900">එකට ගතකළ සුන්දර දවස්</p>
+          </figcaption>
+        </figure>
+
+        <figure class="reveal bg-cream-100 p-3 rounded-3xl border border-cream-300 shadow-sm">
+          <div class="relative w-full h-56 rounded-2xl overflow-hidden bg-navy-900">
+            <img
+              src="WhatsApp Image 2026-12-20 at 13.41.58.jpeg"
+              alt="95/96 A/L බැච් මතක 2"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-4 text-center text-cream-200">
+              <i data-lucide="image" class="w-7 h-7 text-gold-400 mb-2"></i>
+              <span class="text-xs font-medium">WhatsApp Image 2026-12-20 at 13.41.58.jpeg</span>
+            </div>
+          </div>
+          <figcaption class="mt-3 text-center">
+            <p class="font-serif text-sm font-semibold text-navy-900">හිනාවෙන් පිරුණු හමුවීම්</p>
+          </figcaption>
+        </figure>
+
+        <figure class="reveal bg-cream-100 p-3 rounded-3xl border border-cream-300 shadow-sm">
+          <div class="relative w-full h-56 rounded-2xl overflow-hidden bg-navy-900">
+            <img
+              src="WhatsApp Image 2026-12-20 at 13.40.58.jpeg"
+              alt="95/96 A/L බැච් මතක 3"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-4 text-center text-cream-200">
+              <i data-lucide="image" class="w-7 h-7 text-gold-400 mb-2"></i>
+              <span class="text-xs font-medium">WhatsApp Image 2026-12-20 at 13.40.58.jpeg</span>
+            </div>
+          </div>
+          <figcaption class="mt-3 text-center">
+            <p class="font-serif text-sm font-semibold text-navy-900">සොරබොර ගෙදර මතක</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="mt-6 text-center text-xs text-navy-700/80 max-w-2xl mx-auto">
+        සටහන: Netlify Drop හෝ GitHub Pages වෙත publish කරන විට, ඉහත ඡායාරූප 3 සහ සොරබොර ගෙදර හොටෙල් ඡායාරූප (අවශ්‍ය නම්) <code>index.html</code> පවතින එම ෆෝල්ඩරය තුළම තබන්න.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 5. RSVP FORM & DUAL TRACKING ==================== -->
+  <section id="rsvp" class="py-16 sm:py-20 px-4 sm:px-6">
+    <div class="max-w-2xl mx-auto">
+      <div class="reveal bg-navy-900 text-cream-50 rounded-3xl p-6 sm:p-10 shadow-2xl border border-gold-400/25">
+        <div class="text-center mb-7">
+          <p class="text-xs font-semibold tracking-widest text-gold-300 uppercase">RSVP</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-cream-50 mt-1">
+            ඔබේ පැමිණීම තහවුරු කරන්න
+          </h2>
+          <p class="text-xs sm:text-sm text-cream-200/80 mt-2">
+            Google Sheet වෙත සටහන් කිරීමට හෝ WhatsApp හරහා Erandi (077 368 9112) වෙත යැවීමට පහත පෝරමය පුරවන්න.
+          </p>
+        </div>
+
+        <form id="rsvp-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="rsvp-name" class="block text-xs sm:text-sm font-medium text-gold-200 mb-1.5">
+                ඔබේ නම <span class="text-gold-400">*</span>
+              </label>
+              <input
+                id="rsvp-name"
+                type="text"
+                required
+                placeholder="උදා: කමල් පෙරේරා"
+                class="w-full px-4 py-3 rounded-2xl bg-navy-950/80 border border-gold-400/30 text-cream-50 placeholder-cream-200/40 focus:outline-none focus:border-gold-400 text-sm"
+              />
+            </div>
+
+            <div>
+              <label for="rsvp-phone" class="block text-xs sm:text-sm font-medium text-gold-200 mb-1.5">
+                දුරකථන අංකය (විකල්ප)
+              </label>
+              <input
+                id="rsvp-phone"
+                type="tel"
+                placeholder="උදා: 077 123 4567"
+                class="w-full px-4 py-3 rounded-2xl bg-navy-950/80 border border-gold-400/30 text-cream-50 placeholder-cream-200/40 focus:outline-none focus:border-gold-400 text-sm"
+              />
+            </div>
+          </div>
+
+          <div>
+            <span class="block text-xs sm:text-sm font-medium text-gold-200 mb-2">
+              සහභාගී වනවාද?
+            </span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <label class="cursor-pointer">
+                <input type="radio" name="attendance" value="ඔව්, අනිවාර්යයෙන් එනවා" checked class="peer sr-only" />
+                <div class="p-3 rounded-2xl border border-gold-400/30 bg-navy-950/60 text-center text-xs sm:text-sm text-cream-100 peer-checked:bg-gold-400 peer-checked:text-navy-950 peer-checked:font-semibold transition">
+                  ඔව්, අනිවාර්යයෙන් එනවා
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="attendance" value="බලලා කියන්නම්" class="peer sr-only" />
+                <div class="p-3 rounded-2xl border border-gold-400/30 bg-navy-950/60 text-center text-xs sm:text-sm text-cream-100 peer-checked:bg-gold-400 peer-checked:text-navy-950 peer-checked:font-semibold transition">
+                  බලලා කියන්නම්
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="attendance" value="එන්න වෙන්නේ නැහැ" class="peer sr-only" />
+                <div class="p-3 rounded-2xl border border-gold-400/30 bg-navy-950/60 text-center text-xs sm:text-sm text-cream-100 peer-checked:bg-gold-400 peer-checked:text-navy-950 peer-checked:font-semibold transition">
+                  එන්න වෙන්නේ නැහැ
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label for="rsvp-guests" class="block text-xs sm:text-sm font-medium text-gold-200 mb-1.5">
+              පැමිණෙන පිරිස (Guests)
+            </label>
+            <input
+              id="rsvp-guests"
+              type="number"
+              min="0"
+              max="20"
+              value="1"
+              class="w-full px-4 py-3 rounded-2xl bg-navy-950/80 border border-gold-400/30 text-cream-50 focus:outline-none focus:border-gold-400 text-sm"
+            />
+          </div>
+
+          <div>
+            <label for="rsvp-note" class="block text-xs sm:text-sm font-medium text-gold-200 mb-1.5">
+              සටහනක් (Note)
+            </label>
+            <textarea
+              id="rsvp-note"
+              rows="2"
+              placeholder="කෙටි සුබ පැතුමක් හෝ විශේෂ සටහනක්..."
+              class="w-full px-4 py-3 rounded-2xl bg-navy-950/80 border border-gold-400/30 text-cream-50 placeholder-cream-200/40 focus:outline-none focus:border-gold-400 text-sm"
+            ></textarea>
+          </div>
+
+          <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button
+              id="submit-sheet-btn"
+              type="submit"
+              class="w-full bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-navy-950 font-bold text-sm py-3.5 rounded-full shadow-lg transition flex items-center justify-center gap-2"
+            >
+              <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+              තහවුරු කරන්න (Sheet)
+            </button>
+
+            <button
+              id="submit-whatsapp-btn"
+              type="button"
+              class="w-full bg-navy-800 hover:bg-navy-700 text-gold-200 border border-gold-400/45 font-semibold text-sm py-3.5 rounded-full transition flex items-center justify-center gap-2"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              WhatsApp හරහා යවන්න
+            </button>
+          </div>
+
+          <p class="text-[11px] text-cream-200/65 text-center pt-1">
+            WhatsApp බොත්තම එබූ විට පණිවිඩය සූදානම් වන අතර, අවසාන Send බොත්තම ඔබා යවන්න.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. FOOTER ==================== -->
+  <footer class="bg-navy-950 text-cream-100 py-12 px-5 text-center border-t border-gold-400/20">
+    <div class="max-w-xl mx-auto space-y-2.5">
+      <p class="font-display text-3xl font-bold gold-text">95 / 96 A/L</p>
+      <p class="font-serif text-sm sm:text-base text-gold-200">
+        2026 දෙසැම්බර් 26 • සොරබොර ගෙදර හොටෙල් පරිශ්‍රය, මහියංගනය
+      </p>
+      <p class="text-xs text-cream-200/75">
+        විමසීම්: Erandi – 077 368 9112 • හෝටලය: 0552 258 307
+      </p>
+      <div class="pt-2 flex items-center justify-center gap-4 text-xs">
+        <a href="tel:0773689112" class="text-gold-300 hover:underline">Call Erandi</a>
+        <span class="text-gold-400/40">•</span>
+        <a href="https://wa.me/94773689112" target="_blank" rel="noopener noreferrer" class="text-gold-300 hover:underline">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CONFIRMATION MODAL ==================== -->
+  <div id="rsvp-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/80 backdrop-blur-sm px-4">
+    <div class="bg-cream-50 text-navy-900 rounded-3xl max-w-md w-full p-7 text-center shadow-2xl border border-gold-400/40">
+      <div class="w-14 h-14 mx-auto rounded-full bg-navy-900 text-gold-300 flex items-center justify-center mb-4">
+        <i data-lucide="check" class="w-7 h-7"></i>
+      </div>
+      <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900">ස්තූතියි!</h3>
+      <div id="modal-summary" class="text-xs sm:text-sm text-navy-800 mt-3 space-y-1.5 text-left bg-cream-100 p-4 rounded-2xl border border-cream-300"></div>
+      <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
+        <a
+          id="modal-wa-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex-1 inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-navy-800 text-gold-200 font-semibold text-xs sm:text-sm py-3 px-4 rounded-full transition"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          WhatsApp විවෘත කරන්න
+        </a>
+        <button
+          id="close-modal"
+          type="button"
+          class="flex-1 bg-cream-200 hover:bg-gold-200 text-navy-900 font-semibold text-xs sm:text-sm py-3 px-4 rounded-full transition"
+        >
+          වසන්න
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    /**
+     * OPTIONAL GOOGLE SHEET INTEGRATION:
+     * Paste your deployed Google Apps Script Web App URL below to log RSVPs into Google Sheets.
+     * Leave blank ('') to safely fall back to local browser storage + WhatsApp redirect.
+     */
+    const GOOGLE_APPS_SCRIPT_URL = '';
+    const COORDINATOR_WHATSAPP = '94773689112';
+
+    lucide.createIcons();
+
+    // 1. Subtle Warm Light Particles
+    const particleContainer = document.getElementById('particle-container');
+    for (let i = 0; i < 16; i++) {
+      const dot = document.createElement('span');
+      dot.className = 'particle';
+      const size = Math.random() * 12 + 5;
+      dot.style.width = `${size}px`;
+      dot.style.height = `${size}px`;
+      dot.style.left = `${Math.random() * 100}%`;
+      dot.style.bottom = `-${Math.random() * 20}vh`;
+      dot.style.animationDuration = `${Math.random() * 12 + 10}s`;
+      dot.style.animationDelay = `${Math.random() * 8}s`;
+      particleContainer.appendChild(dot);
+    }
+
+    // 2. Scroll Reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+
+    // 3. Countdown to Dec 26, 2026 08:30 AM (+05:30)
+    const targetTime = new Date('2026-12-26T08:30:00+05:30').getTime();
+    const daysEl = document.getElementById('days');
+    const hoursEl = document.getElementById('hours');
+    const minutesEl = document.getElementById('minutes');
+    const secondsEl = document.getElementById('seconds');
+    const countdownGrid = document.getElementById('countdown-grid');
+    const countdownEnded = document.getElementById('countdown-ended');
+
+    function tickCountdown() {
+      const diff = targetTime - Date.now();
+      if (diff <= 0) {
+        countdownGrid.classList.add('hidden');
+        countdownEnded.classList.remove('hidden');
+        return;
+      }
+      daysEl.textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+      hoursEl.textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, '0');
+      minutesEl.textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+      secondsEl.textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+    }
+    tickCountdown();
+    setInterval(tickCountdown, 1000);
+
+    // 4. RSVP Helpers
+    const rsvpForm = document.getElementById('rsvp-form');
+    const rsvpModal = document.getElementById('rsvp-modal');
+    const modalSummary = document.getElementById('modal-summary');
+    const modalWaLink = document.getElementById('modal-wa-link');
+    const closeModal = document.getElementById('close-modal');
+    const submitSheetBtn = document.getElementById('submit-sheet-btn');
+    const submitWhatsappBtn = document.getElementById('submit-whatsapp-btn');
+
+    function collectRsvpData() {
+      const name = document.getElementById('rsvp-name').value.trim();
+      const phone = document.getElementById('rsvp-phone').value.trim() || 'ලබා දී නැත';
+      const attendance = document.querySelector('input[name="attendance"]:checked').value;
+      const guests = document.getElementById('rsvp-guests').value || '1';
+      const note = document.getElementById('rsvp-note').value.trim() || '-';
+      return { name, phone, attendance, guests, note, timestamp: new Date().toISOString() };
+    }
+
+    function buildWhatsAppUrl(data) {
+      const text = [
+        '95 / 96 A/L බැච් සුහද හමුව - RSVP',
+        `නම: ${data.name}`,
+        `දුරකථන: ${data.phone}`,
+        `තත්ත්වය: ${data.attendance}`,
+        `පිරිස: ${data.guests}`,
+        `සටහන: ${data.note}`,
+      ].join('\n');
+      return `https://wa.me/${COORDINATOR_WHATSAPP}?text=${encodeURIComponent(text)}`;
+    }
+
+    function openConfirmationModal(data, statusNote) {
+      modalSummary.innerHTML = `
+        <p><strong>නම:</strong> ${data.name}</p>
+        <p><strong>තත්ත්වය:</strong> ${data.attendance}</p>
+        <p><strong>පිරිස:</strong> ${data.guests}</p>
+        <p><strong>දුරකථන:</strong> ${data.phone}</p>
+        <p><strong>සටහන:</strong> ${data.note}</p>
+        <p class="pt-1 text-xs text-gold-500 font-medium">${statusNote}</p>
+      `;
+      modalWaLink.href = buildWhatsAppUrl(data);
+      rsvpModal.classList.remove('hidden');
+      rsvpModal.classList.add('flex');
+    }
+
+    async function sendToGoogleSheet(data) {
+      try {
+        const existing = JSON.parse(localStorage.getItem('rsvp_95_96_al') || '[]');
+        existing.push(data);
+        localStorage.setItem('rsvp_95_96_al', JSON.stringify(existing));
+      } catch (_) {}
+
+      if (!GOOGLE_APPS_SCRIPT_URL) {
+        return 'Google Sheet URL සකසා නොමැත — තොරතුරු දේශීයව සුරකින ලදී.';
+      }
+
+      try {
+        await fetch(GOOGLE_APPS_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data),
+        });
+        return 'Google Sheet වෙත සාර්ථකව යවන ලදී.';
+      } catch (err) {
+        return 'Google Sheet වෙත යැවීමේදී ගැටලුවක් ඇති විය; WhatsApp හරහා යවන්න.';
+      }
+    }
+
+    rsvpForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = collectRsvpData();
+      if (!data.name) return;
+
+      submitSheetBtn.disabled = true;
+      const statusMsg = await sendToGoogleSheet(data);
+      submitSheetBtn.disabled = false;
+
+      openConfirmationModal(data, statusMsg);
+      rsvpForm.reset();
+    });
+
+    submitWhatsappBtn.addEventListener('click', () => {
+      const data = collectRsvpData();
+      if (!data.name) {
+        document.getElementById('rsvp-name').focus();
+        return;
+      }
+      const url = buildWhatsAppUrl(data);
+      openConfirmationModal(data, 'WhatsApp පණිවිඩය සූදානම් කර ඇත (Send ඔබන්න).');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    closeModal.addEventListener('click', () => {
+      rsvpModal.classList.add('hidden');
+      rsvpModal.classList.remove('flex');
+    });
+
+    rsvpModal.addEventListener('click', (e) => {
+      if (e.target === rsvpModal) {
+        rsvpModal.classList.add('hidden');
+        rsvpModal.classList.remove('flex');
+      }
+    });
+  </script>
+</body>
+</html>
